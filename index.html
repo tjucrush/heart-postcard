@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fffaf5">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="两个人，六道二选一。一起看看，我们会不会刚好想到一块儿。">
+  <title>心动研究所 · 双人默契问答</title>
+  <meta property="og:title" content="心动研究所 · 有一封给你的邀请">
+  <meta property="og:description" content="六道二选一，看看我们会不会刚好想到一块儿。">
+  <meta property="og:image" content="https://tjucrush.github.io/heart-postcard/hero.webp">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Cpath%20fill='%23d43b61'%20d='M16%2029Q-3%2015%204%207Q10%200%2016%208Q22%200%2028%207Q35%2015%2016%2029Z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="preload" href="./hero.webp" as="image">
+  <script type="module" src="./game.js"></script>
+</head>
+<body>
+  <svg class="symbols" width="0" height="0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="i-heart" viewBox="0 0 24 24">
+        <path fill="currentColor" stroke="none" d="M12 21C8 17.8 1 13.1 1.5 7.9c.5-5.7 7.4-7.1 10.5-2.2 3.3-5 10.3-3.4 10.5 2.4.2 4.7-6.7 10.2-10.5 12.9Z"/>
+      </symbol>
+      <symbol id="i-logo" viewBox="0 0 40 40">
+        <path d="M13 4h14m-11 1v10L6 30q-3 6 4 6h20q7 0 4-6L24 15V5" fill="#fffcf3" stroke-width="2.4"/>
+        <path d="M8 31q5-10 8-10c4-1 8 3 12 2l5 9q.4 2.6-3 2.6H10Q6 34 8 31" stroke="none" fill="#ed7b91"/>
+        <path d="M20 32c-2.6-2-6-4.2-4-6.8q2-2 4 .5 2-2.5 4-.5c2 2.5-1 5-4 6.8Z" fill="#fff6ec" stroke="none"/>
+        <path d="M31 8v7m-3.5-3.5h7M8 14v5m-2.5-2.5h5" stroke-width="1.9"/>
+      </symbol>
+      <symbol id="i-help" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 4.1 2.8q-1.1.5-1.1 2M12 17h.05"/>
+      </symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.6 4.7L19 7" stroke-width="2.7"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M4 16Q3 15.6 3 14V6q0-3 3-3h8q2 0 2.4 2"/></symbol>
+      <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 15V3m-5 5 5-5 5 5M7 11H4v9h16v-9h-3"/></symbol>
+      <symbol id="i-retry" viewBox="0 0 24 24"><path d="M20 10a8 8 0 1 0-.6 5M20 4v6h-6"/></symbol>
+      <symbol id="i-close-room" viewBox="0 0 24 24"><path d="M11 4H4v16h7m-2-8h12m-5-5 5 5-5 5"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+      <symbol id="i-dice" viewBox="0 0 24 24">
+        <g transform="rotate(12 12 12)"><rect x="4" y="4" width="16" height="16" rx="4"/><path stroke-width="2.8" d="M8.6 8.6h.01M12 12h.01M15.4 15.4h.01"/></g>
+      </symbol>
+      <symbol id="i-daily" viewBox="0 0 56 48">
+        <g stroke="#a75c38" stroke-width="1.9">
+          <path fill="#ffe3b5" d="M40 17c14-4 15 12-1 14l1-4c9-1 9-8 0-6z"/>
+          <path fill="#ffdda5" d="M9 16q16 1 34-1c0 12-4 23-13 23H20C12 37 10 27 9 16Z"/>
+          <path fill="#ffefcb" d="M5 36q20 2 41-1c-1 8-38 10-41 1Z"/>
+          <path d="M14 20q1 6 4 10" stroke="#fff4d9" stroke-width="3"/>
+          <path fill="#e8796b" stroke="none" d="M27 32c-12-7-5-14 0-8 6-7 12 0 0 8Z"/>
+          <path d="M19 11c-5-3 3-4 0-8m8 8c-4-4 4-5 1-9m7 8c-3-3 2-4 1-6" stroke="#db9664"/>
+        </g>
+      </symbol>
+      <symbol id="i-flirt" viewBox="0 0 56 48">
+        <g transform="rotate(-9 28 24)" stroke="#b65161" stroke-width="1.8">
+          <rect x="6" y="10" width="43" height="30" rx="4" fill="#ffe1de"/>
+          <path fill="#fff5e7" d="M8 12q19 21 23 16l17-16c-3-3-35-2-40 0Z"/>
+          <path d="m8 38 14-14m25 14L34 24"/>
+          <path fill="#f06786" d="M28 33c-16-11-5-17 0-11 5-7 16 0 0 11Z"/>
+        </g>
+        <path stroke="#d59142" d="M45 1v8m-4-4h8M51 11v4m-2-2h4"/>
+      </symbol>
+      <symbol id="i-pair" viewBox="0 0 56 48">
+        <g stroke="#bb3e5e" stroke-width="1.8">
+          <path fill="#ffb0c4" d="M31 24C30 7 42 6 43 15c6-6 14 2 5 10l-13 6Z"/>
+          <path fill="#f47089" d="M23 41C17 36 2 29 4 18 6 9 17 9 21 16 27 4 41 8 40 18 39 26 31 35 23 41Z"/>
+          <path stroke="#ffe6e5" stroke-width="3" d="M9 21q-1-5 4-5"/>
+          <path stroke="#d59142" d="M15 1v7m-3.5-3.5h7M43 33v9m-4.5-4.5h9"/>
+        </g>
+      </symbol>
+      <symbol id="i-bear" viewBox="0 0 64 64">
+        <g stroke="#89543b" stroke-width="2">
+          <circle cx="13" cy="19" r="9.5" fill="#e4a977"/><circle cx="51" cy="19" r="9.5" fill="#e4a977"/>
+          <path fill="#efb982" d="M6 35c0-14 10-23 26-23s26 9 26 23c0 13-10 21-26 21S6 48 6 35Z"/>
+          <ellipse cx="32" cy="40" rx="10" ry="8" fill="#ffebc8" stroke="none"/>
+          <g fill="#623d30" stroke="none"><circle cx="21" cy="32" r="2.6"/><circle cx="43" cy="32" r="2.6"/><ellipse cx="32" cy="37" rx="3.5" ry="2.5"/></g>
+          <path d="M32 39c-1 4-4 4-5 2m5-2c1 4 4 4 5 2"/>
+          <path stroke="#ef8f7a" stroke-width="4.6" d="M15 39h3m28 0h3"/>
+        </g>
+      </symbol>
+      <symbol id="i-bunny" viewBox="0 0 64 64">
+        <path stroke="#975d53" stroke-width="2" fill="#fffdf5" d="M17 23C9-4 27-6 28 20h8C37-6 55-4 47 23 65 33 61 58 32 58S-1 33 17 23Z"/>
+        <path stroke="#f6b6b8" stroke-width="4" d="m20 10 2 9m22-9-2 9M14 43h4m28 0h4"/>
+        <g fill="#603d35" stroke="none"><circle cx="21" cy="36" r="2.6"/><circle cx="43" cy="36" r="2.6"/><ellipse cx="32" cy="40" rx="2.4" ry="1.8"/></g>
+        <path d="M32 41c-1 4-4 4-5 2m5-2c1 4 4 4 5 2" stroke="#975d53"/>
+      </symbol>
+      <symbol id="i-spark" viewBox="0 0 50 40">
+        <path stroke="none" fill="#df9a54" d="M28 1q1 12 10 13-9 2-10 13-2-11-10-13Q26 13 28 1ZM10 18q1 7 6 8-5 1-6 8-1-7-6-8 5-1 6-8Z"/>
+        <path fill="#ec8496" stroke="none" d="M41 38q-11-3-8-8 2-3 5-1 1-4 5-3 4 2-2 12Z"/>
+      </symbol>
+    </defs>
+  </svg>
+  <header class="mast">
+    <div class="signature"><svg class="icon" aria-hidden="true"><use href="#i-logo"/></svg>Heart Lab</div>
+    <div class="tools"><button class="text-button" data-action="help"><svg class="icon" aria-hidden="true"><use href="#i-help"/></svg>怎么玩</button><button hidden id="leave" class="text-button" data-action="leave"></button></div>
+  </header>
+  <div id="notice" role="status" hidden></div>
+  <main id="app" tabindex="-1">
+    <div class="loading">正在准备问答卡…</div>
+    <noscript>请开启浏览器的 JavaScript 后再试。</noscript>
+  </main>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+  <div id="overlay" hidden>
+    <section id="dialog" role="dialog" aria-modal="true" aria-labelledby="dialog-title"></section>
+  </div>
+</body>
+</html>
